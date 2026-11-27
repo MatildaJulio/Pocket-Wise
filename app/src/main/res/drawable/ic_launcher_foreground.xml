@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dark Navy Squircle Badge matching Image 1 -->
+    <path
+        android:fillColor="#084277"
+        android:pathData="M18,18 h72 a18,18 0 0 1 18,18 v72 a18,18 0 0 1 -18,18 h-72 a18,18 0 0 1 -18,-18 v-72 a18,18 0 0 1 18,-18 z" />
+
+    <!-- Screwdriver (Top-Left Flat Tip to Bottom-Left Thick Handle) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,26 L43,26 L41,33 L35,33 Z
+                          M36,33 L45,42 L41,46 L32,37 Z
+                          M33,45 L22,56 C20,58 20,62 22,64 L28,70 C30,72 34,72 36,70 L47,59 C49,57 49,53 47,51 Z" />
+
+    <!-- Claw Hammer (Top-Right Claw Head to Bottom-Right Thick Handle) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,26 C55,26 54,29 56,32 L59,29 L62,32 L68,26 C69,25 71,25 72,26 L74,28 C75,29 75,31 74,32 L68,38 L71,41 L68,44 C65,46 61,45 59,41 Z
+                          M56,41 L45,52 L49,56 L60,45 Z
+                          M54,56 L65,67 C67,69 71,69 73,67 L76,64 C78,62 78,58 76,56 L65,45 Z" />
+</vector>

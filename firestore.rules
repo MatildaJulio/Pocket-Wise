@@ -1,0 +1,63 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    function getUserData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    function isAdmin() {
+      return isAuthenticated() && getUserData().role == 'ADMIN';
+    }
+
+    // Users collection
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated();
+      allow update: if isAuthenticated() && (request.auth.uid == userId || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    // Pending Vetting collection
+    match /pending_vetting/{vettingId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // Services Catalog collection
+    match /services/{serviceId} {
+      allow read: if true;
+      allow write: if isAuthenticated();
+    }
+
+    // Bookings collection
+    match /bookings/{bookingId} {
+      allow read: if isAuthenticated() && (resource.data.customerUid == request.auth.uid || resource.data.providerUid == request.auth.uid || isAdmin());
+      allow create: if isAuthenticated();
+      allow update: if isAuthenticated() && (resource.data.customerUid == request.auth.uid || resource.data.providerUid == request.auth.uid || isAdmin());
+      allow delete: if isAdmin();
+    }
+
+    // Reviews & Reports collections
+    match /reviews/{reviewId} {
+      allow read, write: if isAuthenticated();
+    }
+    match /reports/{reportId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // Conversations & Messages (Admins strictly blocked from message contents)
+    match /conversations/{conversationId} {
+      allow read, write: if isAuthenticated() && (resource == null || resource.data.customerUid == request.auth.uid || resource.data.providerUid == request.auth.uid || request.resource.data.customerUid == request.auth.uid || request.resource.data.providerUid == request.auth.uid);
+
+      match /messages/{messageId} {
+        allow read, write: if isAuthenticated() && !isAdmin() && (
+          get(/databases/$(database)/documents/conversations/$(conversationId)).data.customerUid == request.auth.uid ||
+          get(/databases/$(database)/documents/conversations/$(conversationId)).data.providerUid == request.auth.uid
+        );
+      }
+    }
+  }
+}

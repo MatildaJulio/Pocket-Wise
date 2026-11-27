@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248350761237",
+    "project_id": "malawi-service-connect",
+    "storage_bucket": "malawi-service-connect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248350761237:android:0126e400a3562decb4c91c",
+        "android_client_info": {
+          "package_name": "com.example.malawiserviceconnect1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD33Z7G1F9TA3W9vqp5yQuC2zLHJhMVuCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

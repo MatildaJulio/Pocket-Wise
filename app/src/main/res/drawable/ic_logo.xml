@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Primary Ocean Blue Circular Background (#047296) -->
+    <path
+        android:fillColor="#047296"
+        android:pathData="M256,16 C123.45,16 16,123.45 16,256 C16,388.55 123.45,496 256,496 C388.55,496 496,388.55 496,256 C496,123.45 388.55,16 256,16 Z" />
+
+    <!-- Top Crescent White Arc -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,125 C185,65 327,65 412,125 C332,82 180,82 100,125 Z" />
+
+    <!-- LEFT BANKNOTE (Tilted Left) -->
+    <!-- White Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M175,148 L230,134 L254,226 L199,240 Z" />
+    <!-- Blue Inner Border Line -->
+    <path
+        android:fillColor="#047296"
+        android:pathData="M183,156 L224,146 L244,220 L203,230 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M186,160 L221,150 L240,217 L205,227 Z" />
+
+    <!-- MIDDLE BANKNOTE (Slight Left Tilt) -->
+    <!-- White Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M232,134 L302,140 L286,230 L216,224 Z" />
+    <!-- 4 Diagonal Blue Lines on Top-Right -->
+    <path
+        android:strokeColor="#047296"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M276,155 L294,157 M274,163 L292,165 M272,171 L290,173 M270,179 L288,181" />
+    <!-- Blue Circle with Dollar Sign -->
+    <path
+        android:fillColor="#047296"
+        android:pathData="M260,218 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M260,218 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0" />
+    <!-- Dollar Sign Lines -->
+    <path
+        android:strokeColor="#047296"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M260,209 L260,227 M256,212 C256,210 264,210 264,214 C264,218 256,218 256,222 C256,226 264,226 264,224" />
+
+    <!-- RIGHT BANKNOTE (Tilted Right) -->
+    <!-- White Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M274,140 L354,185 L314,255 L234,210 Z" />
+    <!-- 4 Horizontal/Angled Blue Lines -->
+    <path
+        android:strokeColor="#047296"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M298,168 L330,186 M293,177 L325,195 M288,186 L320,204 M283,195 L315,213" />
+
+    <!-- WALLET MAIN BODY -->
+    <!-- Outer White Frame with Rounded Corners -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M176,230 L314,230 A16,16 0 0,1 330,246 L330,354 A16,16 0 0,1 314,370 L176,370 A16,16 0 0,1 160,354 L160,246 A16,16 0 0,1 176,230 Z" />
+
+    <!-- Inner Blue Pocket Panel -->
+    <path
+        android:fillColor="#047296"
+        android:pathData="M176,246 L302,246 A8,8 0 0,1 310,254 L310,346 A8,8 0 0,1 302,354 L176,354 A8,8 0 0,1 168,346 L168,254 A8,8 0 0,1 176,246 Z" />
+
+    <!-- WALLET FLAP TAB -->
+    <!-- White Tab extending right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M305,280 L328,280 A30,30 0 0,1 358,310 A30,30 0 0,1 328,340 L305,340 Z" />
+
+    <!-- Blue Snap Button -->
+    <path
+        android:fillColor="#047296"
+        android:pathData="M334,310 m-10,0 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0" />
+
+</vector>
